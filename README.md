@@ -271,4 +271,9 @@ Built for smallholder farmers in Kenya to maximize income through better crop ma
 
 ---
 
-**Ready to empower farmers?** Run `streamlit run dashboard.py` to get started! 🌾
+## Team
+This work was made possible by the following:
+
+1. Jane Shiku - (GitHub)[https://github.com/Gitonga1]
+2. Sidney Muriuki - (GitHub)[https://github.com/mathncode-sid]
+3. Asha Mulki
